@@ -1,4 +1,6 @@
-# ask user for their name
+
+
+""" # ask user for their name
 name = input("What's your name? ").strip().title()
 
 # Remove whitespace from str and Capitalize user's name
@@ -9,8 +11,11 @@ first, last = name.split(" ")
 
 #Say hello to user
 print(f"Hello, {first}")
+ """
+def hello(to="world"):
+  print("hello,", to)
 
-
-
-
+hello()
+name = input("what's your name? ")
+hello(name)
 
